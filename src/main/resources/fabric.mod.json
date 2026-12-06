@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "bachallon_crystal_ai",
+  "version": "${version}",
+  "name": "Bachallon Crystal AI",
+  "description": "A local practice-mode toggle starter for Minecraft 1.21.11.",
+  "authors": ["Bachallon"],
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.bachallon.crystalai.CrystalAIClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
